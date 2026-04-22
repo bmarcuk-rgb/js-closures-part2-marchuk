@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCache Pro | Марчук Б.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="top-nav">
+            <div class="brand">
+                <h1>SmartCache Pro</h1>
+                <span class="badge">Практична 9.2 | Марчук Богдан</span>
+            </div>
+            <div class="global-stats">
+                <div class="stat-badge hit">Кеш (Hits): <span id="valHits">0</span></div>
+                <div class="stat-badge miss">Нові (Misses): <span id="valMisses">0</span></div>
+            </div>
+        </header>
+
+        <main class="grid">
+            <section class="card">
+                <div class="card-header">1. LRU Cache (Математика)</div>
+                <p class="desc">Пошук 20 000-го простого числа (Дуже важкий процес).</p>
+                <div class="actions">
+                    <button id="btnMathClear" class="btn-outline">Без кешу</button>
+                    <button id="btnMathCached" class="btn-primary">З кешем</button>
+                </div>
+                <div id="resMath" class="result-box">Натисніть кнопку...</div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">2. Кеш з кастомним ключем</div>
+                <p class="desc">Генерація звіту за ID користувача.</p>
+                <div class="actions">
+                    <button id="btnReport" class="btn-primary">Звіт для ID: 105</button>
+                </div>
+                <div id="resReport" class="result-box">Натисніть кнопку...</div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">3. Асинхронний кеш (API)</div>
+                <p class="desc">Симуляція запиту до бази даних (1.5 сек).</p>
+                <div class="actions">
+                    <button id="btnDb" class="btn-primary">Завантажити профіль</button>
+                </div>
+                <div id="resDb" class="result-box">Натисніть кнопку...</div>
+            </section>
+
+            <section class="card">
+                <div class="card-header">4. Тимчасовий кеш (TTL)</div>
+                <p class="desc">Курс валют (кешується рівно на 4 секунди).</p>
+                <div class="actions">
+                    <button id="btnRates" class="btn-primary">Отримати курс</button>
+                </div>
+                <div id="resRates" class="result-box">Натисніть кнопку...</div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
